@@ -1,0 +1,1 @@
+I explored Unity thoroughly and created a student account. They gave me a free student package. While I was waiting, I downloaded Unity Hub. I was sent my code via mail. I was able to activate a Unity Pro plan, and I downloaded and installed the 2019 version of Unity. I created a new project called "Freshman", which is going to be my game.
