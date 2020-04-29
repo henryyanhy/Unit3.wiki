@@ -1,3 +1,1 @@
-Welcome to the Unit3 wiki!
-
-borat
+Welcome to my Unit3 wiki!
