@@ -1,0 +1,1 @@
+I've finished drawing and coloring all 4 characters. I may add more later on, but right now it's just Nancy, Chad, Ms. M, and Professor Brown.
