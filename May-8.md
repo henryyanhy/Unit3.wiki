@@ -1,1 +1,2 @@
 I've finished designing some characters. I may add more later on, but right now I think I will narrow it down to just Nancy, Chad, Ms. M, and Professor Brown to begin with.
+![](https://henryyanhy.github.io/Unit3/Characters.jpeg)
