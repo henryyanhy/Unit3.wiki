@@ -1,1 +1,2 @@
 I've made the swiping motion with Professor Brown's card. Text gradually shows up on the card as you swipe from left to right. The next step is to make that text different on each side for the options.
+![](https://henryyanhy.github.io/Unit3/Swipe.png)
