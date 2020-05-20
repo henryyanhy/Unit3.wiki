@@ -1,2 +1,2 @@
-I've started working on the game in Unity. I imported the Sprites I've drawn, and I've made an interface with 1 card to begin with, of Professor Brown. The next step is to code the card swiping motion.
+I've started working on the game in Unity. I imported all four Sprites that I've drawn, and I've made an interface with 1 card to begin with, of Professor Brown. The next step is to code the card swiping motion.
 ![](https://henryyanhy.github.io/Unit3/Profalone.png)
